@@ -1,5 +1,3 @@
-# nonfractal: MATLAB Toolbox for estimating nonfractal connectivity and fractal connectivity
-
 ## Description 
 It is a MATLAB toolbox for estimating both nonfractal connectivity and fractal connectivity from a set of time series with long-range dependence such as resting state fMRI BOLD signals.
 
